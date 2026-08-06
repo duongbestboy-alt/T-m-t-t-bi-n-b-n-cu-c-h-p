@@ -1,0 +1,6 @@
+{
+  "name": "Bản Tóm Tắt Cuộc Họp Viglacera - Vinatea",
+  "description": "Biên bản & Tóm tắt chiến lược hợp tác chuyển đổi đất nông nghiệp chè sang KCN Đoan Hùng II và Thanh Ba II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
